@@ -1736,7 +1736,7 @@
     "support": "Финансирование встреч, переводчики, трансфер",
     "seats": null,
     "left": null,
-    "status": "upcoming",
+    "status": "past",
     "desc": "",
     "src": "https://moscow-export.com#form-land"
   },
@@ -1759,7 +1759,7 @@
     "support": "Уточняйте в центре поддержки экспорта региона",
     "seats": null,
     "left": null,
-    "status": "upcoming",
+    "status": "past",
     "desc": "Многоотраслевая бизнес-миссия хабаровских экспортёров в Харбин и Чанчунь для установления контактов с китайскими партнёрами.",
     "src": "https://khabexport.com/activity/mnogootraslevaya-biznes-missiya-v-kitay-kharbin-i-chanchun/"
   },
@@ -1782,7 +1782,7 @@
     "support": "Уточняйте в центре поддержки экспорта региона",
     "seats": null,
     "left": null,
-    "status": "upcoming",
+    "status": "past",
     "desc": "Бизнес-миссия в Циндао для установления деловых контактов с китайскими партнёрами.",
     "src": "https://exportkld.ru/events/biznes_missiya_v_kitayskuyu_narodnuyu_respubliku_g_tsindao/"
   },
@@ -1805,7 +1805,7 @@
     "support": "Уточняйте в центре поддержки экспорта региона",
     "seats": null,
     "left": null,
-    "status": "upcoming",
+    "status": "past",
     "desc": "Реверсная бизнес-миссия с участием узбекских покупателей для российских экспортёров.",
     "src": "https://exportkld.ru/events/reversnaya_biznes_missiya_iz_uzbekistana/"
   },
@@ -1828,7 +1828,7 @@
     "support": "Уточняйте в центре поддержки экспорта региона",
     "seats": null,
     "left": null,
-    "status": "upcoming",
+    "status": "past",
     "desc": "Реверсная бизнес-миссия: покупатели из Таджикистана приезжают в Майкоп для переговоров с экспортёрами Адыгеи.",
     "src": "https://export01.ru/events/reversnaya-biznes-missiya-iz-respubliki-tadzhikistan-2026"
   },
@@ -1851,7 +1851,7 @@
     "support": "Уточняйте в центре поддержки экспорта региона",
     "seats": null,
     "left": null,
-    "status": "upcoming",
+    "status": "past",
     "desc": "Реверсная бизнес-миссия: закупочная сессия с участием казахстанских покупателей в Омске для местных экспортёров.",
     "src": "https://ved55.ru/event/1-2-dekabrya-zakupochnaya-sessiya-omsk-kazahstan/"
   },
@@ -1874,7 +1874,7 @@
     "support": "Уточняйте в центре поддержки экспорта региона",
     "seats": null,
     "left": null,
-    "status": "upcoming",
+    "status": "past",
     "desc": "Реверсная бизнес-миссия с участием узбекских покупателей для калининградских экспортёров.",
     "src": "https://exportkld.ru/events/reversnaya_biznes_missiya_iz_uzbekistana/"
   },
@@ -1897,7 +1897,7 @@
     "support": "Уточняйте на сайте организатора",
     "seats": null,
     "left": null,
-    "status": "upcoming",
+    "status": "past",
     "desc": "👍 👍 👍 👍 👍 👍 «Агроэкспорт» совместно с Минсельхозом России организует деловую миссию российских экспортеров продукции АПК в Таиланд ✅ 2 – 4 декабря в Бангкоке пройдет деловая миссия российских компаний-экспортеров продукции АПК. Мероприятие организовано «Агроэкспортом» совместно с Минсельхозом России",
     "src": "https://t.me/moscowexport/4639"
   },
@@ -1920,7 +1920,7 @@
     "support": "Уточняйте в центре поддержки экспорта региона",
     "seats": null,
     "left": null,
-    "status": "upcoming",
+    "status": "past",
     "desc": "Бизнес-миссия по поиску партнёров в Казахстане для калининградских производителей.",
     "src": "https://exportkld.ru/events/kaliningradskie_proizvoditeli_smogut_nayti_novykh_partnyerov_iz_kazakhstana/"
   },
@@ -1943,7 +1943,7 @@
     "support": "Уточняйте в центре поддержки экспорта региона",
     "seats": null,
     "left": null,
-    "status": "upcoming",
+    "status": "past",
     "desc": "Реверсная бизнес-миссия с приездом египетских покупателей для переговоров с калужскими экспортёрами.",
     "src": "https://kalugaexport.ru/events/reversnaya-biznes-missiya-s-uchastiem-predstavitelej-kompanij-iz-egipta/"
   },
@@ -1966,7 +1966,7 @@
     "support": "Уточняйте в центре поддержки экспорта региона",
     "seats": null,
     "left": null,
-    "status": "upcoming",
+    "status": "past",
     "desc": "Бизнес-миссия калужских экспортёров в Каир для установления контактов с египетскими партнёрами.",
     "src": "https://kalugaexport.ru/events/biznes-missiya-v-g-kair-egipet/"
   },
@@ -2047,7 +2047,7 @@
     "cc": "KZ",
     "city": "Атырау, Астана",
     "ds": "2026-12-07",
-    "dl": "с: 07.12.2026 по: 09.12.2026",
+    "dl": "07.12.2026 — 09.12.2026",
     "industry": [
       "Все отрасли"
     ],
@@ -2059,7 +2059,7 @@
     "seats": null,
     "left": null,
     "status": "upcoming",
-    "desc": "Международная бизнес-миссия удмуртских компаний нефтегазовой отрасли в Казахстан для поиска партнеров и выхода на рынок страны.",
+    "desc": "Бизнес-миссия в Казахстан для компаний нефтегазовой отрасли, ищущих партнеров на местном рынке.",
     "src": "https://madeinudmurtia.ru/export/actions/center/biznes-missiya-v-respubliku-kazakhstan-g-atyrau-g-astana-neftegazovaya-otrasl/"
   },
   {
@@ -2105,7 +2105,7 @@
     "seats": null,
     "left": null,
     "status": "upcoming",
-    "desc": "Реверсная бизнес-миссия: грузинские покупатели приезжают в Майкоп для переговоров с экспортёрами региона.",
+    "desc": "Реверсная бизнес-миссия с грузинскими покупателями для экспортёров Республики Адыгея.",
     "src": "https://export01.ru/events/reversnaya-biznes-missiya-iz-gruzii-2026"
   },
   {
@@ -2162,7 +2162,7 @@
     "cc": "UZ",
     "city": "Ташкент",
     "ds": "2026-12-09",
-    "dl": "с: 09.12.2026 по: 11.12.2026",
+    "dl": "09.12.2026 — 11.12.2026",
     "industry": [
       "Все отрасли"
     ],
@@ -2174,7 +2174,7 @@
     "seats": null,
     "left": null,
     "status": "upcoming",
-    "desc": "Международная выставка товаров для материнства и детства в Ташкенте для экспортеров, ищущих выход на рынок Узбекистана.",
+    "desc": "Международная выставка товаров для материнства и детства в Ташкенте для профильных экспортеров.",
     "src": "https://madeinudmurtia.ru/export/actions/center/10-ya-mezhdunarodnaya-spetsializirovannaya-vystavka-materinstva-i-detstva-kinderexpo-uzbekistan-2026/"
   },
   {
@@ -2224,6 +2224,29 @@
     "src": "https://moscow-export.com#form-land"
   },
   {
+    "id": 78026,
+    "title": "Реверсная бизнес-миссия (прием иностранной делегации) 22–25 декабря 2026",
+    "type": "mission",
+    "country": "Киргизия",
+    "cc": "KG",
+    "city": "",
+    "ds": "2026-12-22",
+    "dl": "с 22.12.26 по 25.12.26",
+    "industry": [
+      "Все отрасли"
+    ],
+    "org": "АНО «Центр экспорта Ярославской области»",
+    "org_s": "ЦПЭ Ярославская обл.",
+    "org_level": "Региональный",
+    "org_icon": "📦",
+    "support": "Уточняйте в центре поддержки экспорта региона",
+    "seats": null,
+    "left": null,
+    "status": "upcoming",
+    "desc": "Реверсная бизнес-миссия с делегациями из Киргизии и Республики Беларусь для ярославских экспортеров.",
+    "src": "https://exportcenter76.ru/meropriyatiya/"
+  },
+  {
     "id": 75833,
     "title": "Международная бизнес-миссия в Республику Беларусь",
     "type": "mission",
@@ -2243,7 +2266,7 @@
     "seats": null,
     "left": null,
     "status": "upcoming",
-    "desc": "Бизнес-миссия в Минск для экспортёров Адыгеи, заинтересованных в белорусском рынке.",
+    "desc": "Бизнес-миссия в Минск для экспортёров, заинтересованных в белорусском рынке.",
     "src": "https://export01.ru/events/mezhdunarodnaya-biznes-missiya-v-respubliku-belarus-2027"
   },
   {
@@ -2266,8 +2289,31 @@
     "seats": null,
     "left": null,
     "status": "upcoming",
-    "desc": "Бизнес-миссия в Стамбул для предпринимателей Адыгеи, желающих выйти на турецкий рынок.",
+    "desc": "Бизнес-миссия в Стамбул для установления деловых контактов и выхода на турецкий рынок.",
     "src": "https://export01.ru/events/mezhdunarodnaya-biznes-missiya-v-tureckuyu-respubliku-2027"
+  },
+  {
+    "id": 14053,
+    "title": "Бизнес-миссия в г. Шанхай (Китай)",
+    "type": "mission",
+    "country": "Китай",
+    "cc": "CN",
+    "city": "Шанхай",
+    "ds": "2027-03-09",
+    "dl": "09.03 бизнес-миссия Бизнес-миссия в г. Шанхай (Китай)",
+    "industry": [
+      "Все отрасли"
+    ],
+    "org": "Центр поддержки экспорта Калужской области",
+    "org_s": "ЦПЭ Калужская обл.",
+    "org_level": "Региональный",
+    "org_icon": "📦",
+    "support": "Уточняйте в центре поддержки экспорта региона",
+    "seats": null,
+    "left": null,
+    "status": "upcoming",
+    "desc": "Бизнес-миссия калужских экспортёров в Шанхай для установления контактов с китайскими партнёрами.",
+    "src": "https://kalugaexport.ru/events/biznes-missiya-v-kitaj-2/"
   },
   {
     "id": 75249,
@@ -2289,7 +2335,7 @@
     "seats": null,
     "left": null,
     "status": "upcoming",
-    "desc": "Международная выставка зерна и масла в Китае для экспортёров сельхозпродукции.",
+    "desc": "Международная выставка зерна и масла в Китае для экспортёров сельхозпродукции и переработчиков.",
     "src": "https://export45.com/events/1354/"
   },
   {
@@ -2312,7 +2358,7 @@
     "seats": null,
     "left": null,
     "status": "upcoming",
-    "desc": "Бизнес-миссия калужских экспортёров в Баку для развития сотрудничества с азербайджанскими компаниями.",
+    "desc": "Бизнес-миссия калужских компаний в Баку для поиска партнёров на азербайджанском рынке.",
     "src": "https://kalugaexport.ru/events/biznes-missiya-v-g-baku-azerbajdzhan-2/"
   },
   {
@@ -2335,7 +2381,7 @@
     "seats": null,
     "left": null,
     "status": "upcoming",
-    "desc": "Реверсная бизнес-миссия: покупатели из Саудовской Аравии приезжают в Майкоп для переговоров с экспортёрами Адыгеи.",
+    "desc": "Реверсная бизнес-миссия с участием покупателей из Саудовской Аравии для экспортёров Республики Адыгея.",
     "src": "https://export01.ru/events/reversnaya-biznes-missiya-iz-korolevstva-saudovskaya-araviya-2027"
   },
   {
@@ -2367,7 +2413,7 @@
     "type": "exhibit",
     "country": "Монголия",
     "cc": "MN",
-    "city": "Улан-Батор",
+    "city": "",
     "ds": "2027-04-02",
     "dl": "02 - 04.04.2027",
     "industry": [
@@ -2390,7 +2436,7 @@
     "type": "exhibit",
     "country": "Узбекистан",
     "cc": "UZ",
-    "city": "Ташкент",
+    "city": "",
     "ds": "2027-04-06",
     "dl": "06 - 08.04.2027",
     "industry": [
@@ -2404,7 +2450,7 @@
     "seats": null,
     "left": null,
     "status": "upcoming",
-    "desc": "Международная выставка горнодобывающей промышленности в Узбекистане для экспортёров оборудования и технологий.",
+    "desc": "Международная выставка горнодобывающей промышленности в Узбекистане для экспортёров оборудования и услуг отрасли.",
     "src": "https://export45.com/events/1356/"
   },
   {
@@ -2413,7 +2459,7 @@
     "type": "exhibit",
     "country": "Кыргызстан",
     "cc": "KG",
-    "city": "Бишкек",
+    "city": "",
     "ds": "2027-04-13",
     "dl": "13 - 15.04.2027",
     "industry": [
